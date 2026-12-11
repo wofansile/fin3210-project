@@ -1,0 +1,6 @@
+Pyodide 0.29.5 is distributed under the Mozilla Public License 2.0.
+Source and license: https://github.com/pyodide/pyodide/tree/0.29.5
+Wheels shipped with the runtime include their own licensing information.
+The market snapshot uses normalized historical returns for classroom simulation.
+Source archives: https://github.com/Johnbrick123/sp500-data and https://github.com/manisahni/marketdata
+Additional daily prices for VXUS and SGOV: Yahoo Finance chart API.
