@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: finpilot-ai
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: bash render-build.sh
+    startCommand: python -m uvicorn backend.app.hosted:app --host 0.0.0.0 --port "$PORT" --workers 1 --no-server-header
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: '3.11.9'
+      - key: FINPILOT_HOSTED
+        value: '1'
+      - key: FINPILOT_ALLOW_RESET
+        value: '0'
+      - key: FINPILOT_DB
+        value: /tmp/finpilot-render.sqlite3
+      - key: OPENBLAS_NUM_THREADS
+        value: '1'
+      - key: OMP_NUM_THREADS
+        value: '1'

@@ -1,0 +1,357 @@
+{
+  "source": "Public historical ETF archives and Yahoo Finance",
+  "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+  "per_asset": {
+    "BND": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "8d89c10589cf7507a6ce59c6cb93510c7c9a53726fac64d277f863fba3575940",
+      "downloaded_at": "2026-12-10T16:51:21.182304+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177
+    },
+    "GLD": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-10T16:51:21.182304+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "QQQ": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-10T16:51:21.182304+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "TLT": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-10T16:51:21.182304+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "VNQ": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-10T16:51:21.182304+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "VOO": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-10T16:51:21.182304+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "VTI": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-10T16:51:21.182304+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "VWO": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-10T16:51:21.182304+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "AGG": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-11T03:45:58.516076+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "EFA": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-11T03:45:58.516076+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "IEF": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-11T03:45:58.516076+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "IWM": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-11T03:45:58.516076+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "LQD": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-11T03:45:58.516076+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "SHY": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-11T03:45:58.516076+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "TIP": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-11T03:45:58.516076+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "VEU": {
+      "source": "S&P 500 + ETF Historical Dataset archive",
+      "origin": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "39adb66939c13c3885738fcf5ddd4d046a8038317104605a1fcc7bc3f723b4bd",
+      "upstream_sources": [
+        "yahoo"
+      ],
+      "downloaded_at": "2026-12-11T03:45:58.516076+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-09",
+      "rows": 3254
+    },
+    "VXUS": {
+      "source": "Yahoo Finance chart API",
+      "origin": "https://query1.finance.yahoo.com/v8/finance/chart/VXUS?period1=1388534400&period2=1796947200&interval=1d&events=history&includeAdjustedClose=true",
+      "sha256": "7be799bb26e89ceb956ac55018bda2c9817e9d3586d3d1638f0c65cf64a4b5ac",
+      "downloaded_at": "2026-12-11T04:40:57.630658+00:00",
+      "first": "2014-01-02",
+      "last": "2026-12-10",
+      "rows": 3255
+    },
+    "SGOV": {
+      "source": "Yahoo Finance chart API",
+      "origin": "https://query1.finance.yahoo.com/v8/finance/chart/SGOV?period1=1388534400&period2=1796947200&interval=1d&events=history&includeAdjustedClose=true",
+      "sha256": "10512cdd5882ba43068d6382051d19242ca8ee2a670d3673aecab3b29adeae60",
+      "downloaded_at": "2026-12-11T04:40:57.630658+00:00",
+      "first": "2020-06-01",
+      "last": "2026-12-10",
+      "rows": 1642
+    },
+    "DBC": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "ac89a90e4a7958890a1009845ab0e4cbd796a810ef0d2129a73d217c017255dc",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "Broad commodity futures",
+      "name": "Invesco DB Commodity Index Tracking Fund"
+    },
+    "DBA": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "9f70d81dccea46c2a67f3c72db9090e1da2c31a807cabb8444f3233ba65d9c04",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "Agricultural commodity futures",
+      "name": "Invesco DB Agriculture Fund"
+    },
+    "CPER": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "d0ead3f381a8bc9e5f95b0072f93e82299266215d991f244f7946ae62002a24a",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "Copper futures",
+      "name": "United States Copper Index Fund"
+    },
+    "USO": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "3db4e5878d770e3de4e73be8f337e1dcc6334bbe049120352ab1bc64eed05ab3",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "WTI crude oil futures",
+      "name": "United States Oil Fund"
+    },
+    "SLV": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "1e53f0d0f763b1916a79d983c8d54c5ada632e17807046dd8aa981283ee9e38c",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "Silver bullion",
+      "name": "iShares Silver Trust"
+    },
+    "BNDX": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "f19219a1f45157a6388ab8afb1914262deaf2e00b2fcfbc5f8fe2da72fa1141d",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3176,
+      "instrument": "ETF",
+      "exposure": "International investment-grade bonds",
+      "name": "Vanguard Total International Bond ETF"
+    },
+    "EMB": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "7d09d99d7e7d47154a7a311d2666862747438b024dce683e4665ae5e7c72f638",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "USD emerging-market sovereign bonds",
+      "name": "iShares J.P. Morgan USD Emerging Markets Bond ETF"
+    },
+    "HYG": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "509c9061f52067d9e06f60749e569668c9fd5f103a6a048a2ff5b38d0d686ded",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "US high-yield corporate bonds",
+      "name": "iShares iBoxx High Yield Corporate Bond ETF"
+    },
+    "MBB": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "92dbaca448548110cd7bdbfa76ac6b8bf9da375e1582d4308d72148970255ac0",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "US agency mortgage-backed securities",
+      "name": "iShares MBS ETF"
+    },
+    "XLP": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "111e4c02752a91fd1e579df5edb5d4990bb035c8581a8da248b046e58722a31a",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "US consumer staples equities",
+      "name": "Consumer Staples Select Sector SPDR Fund"
+    },
+    "XLU": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "5622dd06e4c00604ced4dddae0c49d23d6d2be49abaa5e4dff9e82b7a94c7a42",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "US utilities equities",
+      "name": "Utilities Select Sector SPDR Fund"
+    },
+    "XLV": {
+      "source": "Yahoo Finance via the manisahni/marketdata archive",
+      "origin": "https://raw.githubusercontent.com/manisahni/marketdata/main/daily_adjclose_wide.csv",
+      "sha256": "e543a594765440ab890a2ff3264f8961c56f5755cf5ccdfe1c4c24d09d53fd99",
+      "downloaded_at": "2026-12-11T05:30:33.344888+00:00",
+      "first": "2014-01-02",
+      "last": "2026-08-20",
+      "rows": 3177,
+      "instrument": "ETF",
+      "exposure": "US health care equities",
+      "name": "Health Care Select Sector SPDR Fund"
+    }
+  }
+}
